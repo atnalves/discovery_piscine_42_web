@@ -1,0 +1,117 @@
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BARRA DE NAVEGAÇÃO */
+nav {
+    background-color: #152743;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    height: 85px;
+    padding: 0 50px;
+
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* LOGÓTIPO */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 55px;
+    width: auto;
+    object-fit: contain;
+ }
+
+/* OPÇÕES PRINCIPAIS */
+.options {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    list-style: none;
+    gap: 35px;
+
+    height: 100%;
+}
+
+/* TRAIN E SANDWICH */
+.comboios {
+    display: flex;
+    align-items: center;
+
+    position: relative;
+
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+
+    padding: 15px 10px;
+    cursor: pointer;
+
+    transition: color 0.3s ease;
+}
+
+/* EFEITO AO PASSAR O RATO */
+.comboios:hover {
+    color: #f4c56a;
+}
+
+/* SETA DO DROPDOWN */
+.comboios::after {
+    content: "⌄";
+    margin-left: 8px;
+    color: #f4c56a;
+}
+
+/* MENU DROPDOWN */
+.combo-box {
+    display: none;
+    position: absolute;
+
+    top: 100%;
+    left: 0;
+
+    min-width: 150px;
+
+    background-color: rgb(229, 236, 238);
+    list-style: none;
+
+    border-radius: 8px;
+    padding: 8px 0;
+
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* APARECER DROPDOWN */
+.comboios:hover .combo-box {
+    display: block;
+}
+
+/* OPÇÕES DO DROPDOWN */
+.combo-box li {
+    padding: 13px 2px;
+
+    color: #152743;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: normal;
+
+    transition: all 0.3s ease;
+}
+
+/* HOVER NAS OPÇÕES DO DROPDOWN */
+.combo-box li:hover {
+    background-color: #edf2f7;
+    color: #c69b45;
+    padding-left: 27px;
+}

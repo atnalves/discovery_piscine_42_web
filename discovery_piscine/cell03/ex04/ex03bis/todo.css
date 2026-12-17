@@ -1,0 +1,52 @@
+
+/* Estilo geral da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Título */
+h1 {
+    color: #333;
+}
+
+/* Botão New */
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Efeito ao passar o rato no botão */
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Lista de tarefas */
+#ft_list {
+    width: 80%;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+/* Cada tarefa */
+.todo {
+    background-color: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    word-wrap: break-word;
+}
+
+/* Efeito ao passar o rato numa tarefa */
+.todo:hover {
+    background-color: #ffe6e6;
+}

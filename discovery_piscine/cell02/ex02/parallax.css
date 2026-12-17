@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #3b3535;
+}
+
+/* Configuração base do efeito parallax */
+.parallax {
+  min-height: 100vh; /* Ocupa a altura total do ecrã */
+  width: 100%;
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.image1 { background-image: url("https://w.wallhaven.cc/full/zp/wallhaven-zpoxyj.png")
+
+}
+
+.image2{background-image: url("https://w.wallhaven.cc/full/2y/wallhaven-2y16wm.jpg");
+}
+
+/* Caixa preta que desliza por cima das imagens */
+.caixa-preta {
+  background-color: #000000;
+  color: #ffffff;
+  width: 100%;
+  padding: 6rem 1.5rem;
+}
+
+.conteudo {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.conteudo h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+/* Melhora a leitura do texto sobre as fotos */
+.texto-destaque {
+  background: rgba(197, 200, 197, 0.5);
+  padding: 2rem 3rem;
+  border-radius: 8px;
+}

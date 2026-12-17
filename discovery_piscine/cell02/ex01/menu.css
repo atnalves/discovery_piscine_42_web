@@ -1,0 +1,27 @@
+.combo-box
+{
+    display: none;
+    position: absolute;
+}
+.comboios:hover .combo-box
+{
+    display: block;
+}
+nav
+{
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: stretch;
+}
+
+.options{display: flex; background-color: rosybrown;
+    width: 100vw;
+}
+
+.comboios{
+    display: flex;
+    margin-left: 10px;
+    padding-right: 25px;
+    padding-left: 0px;
+}

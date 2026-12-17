@@ -1,0 +1,151 @@
+/* table{width: 20%;
+    border-collapse: collapse;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5%;    
+}
+
+th{
+    border: 1px black;
+    margin-left: 0;
+    width: 20%;
+    height: auto;
+    align-content:center
+}
+
+.botao{
+    background-color: rgb(202, 165, 165);
+}
+
+
+a{
+    text-decoration: none;
+}
+
+
+/* Configuração geral */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Cartão */
+
+table {
+    width: 300px;
+    border-collapse: collapse;
+    background: linear-gradient(145deg, #ffffff, #eeeeee);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+    padding: 20px;
+}
+
+/* Células */
+
+th {
+    border: none;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Fotografia */
+
+.foto {
+    padding-top: 30px;
+}
+
+.foto img {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #243b55;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Nome */
+
+.nome {
+    font-size: 24px;
+    font-weight: bold;
+    color: #243b55;
+    padding-top: 15px;
+}
+
+/* Nível */
+
+.nivel {
+    font-size: 14px;
+    color: #777;
+    padding-bottom: 20px;
+}
+
+.nivel span {
+    font-weight: bold;
+    color: #243b55;
+}
+
+/* Redes sociais */
+
+.redes {
+    padding: 15px;
+}
+
+.redes a {
+    color: #243b55;
+    font-size: 27px;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.redes a:hover {
+    color: #d49b50;
+    transform: scale(1.2);
+}
+
+/* Botão de contacto */
+
+.botao {
+    padding: 20px 30px 30px;
+}
+
+.botao div {
+    background: linear-gradient(135deg, #243b55, #141e30);
+    border-radius: 30px;
+    padding: 13px;
+    transition: 0.3s;
+}
+
+.botao a {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    display: block;
+}
+
+.botao i {
+    margin-left: 8px;
+}
+
+.botao div:hover {
+    background: linear-gradient(135deg, #d49b50, #b47b35);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+a{
+    text-decoration: none;
+}
